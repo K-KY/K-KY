@@ -88,8 +88,8 @@ Platforms (AWS & GCP)**. I love building scalable systems, optimizing performanc
 
 <p>
   <img alt="" src="https://img.shields.io/badge/Mysql-4479A1?style=flat-round&logo=MySQL&logoColor=ffffff">
-  <img alt="" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-round&logo=mongodb&logoColor=ffffff">
-</p>
+ <!-- <img alt="" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-round&logo=mongodb&logoColor=ffffff">
+</p> -->
 
 ##### **DevOps**
 
