@@ -29,16 +29,6 @@ Platforms (AWS & GCP)**. I love building scalable systems, optimizing performanc
 
 ---
 
-### 💻 Algorithm
-
-<div>
-    <a href="https://solved.ac/kyuyoungk">
-        <img alt="" src="http://mazassumnida.wtf/api/generate_badge?boj=kyuyoungk" width="100%"/>
-    </a>
-</div>
-
----
-
 ### 📊 GitHub Stats
 
 <div>
