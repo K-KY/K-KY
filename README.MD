@@ -12,9 +12,6 @@ Platforms (AWS & GCP)**. I love building scalable systems, optimizing performanc
 
 ---
 
-
-### 📊 GitHub Stats
-
 <div>
 
 <a href="https://github.com/anuraghazra/github-readme-stats">
