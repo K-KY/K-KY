@@ -12,21 +12,6 @@ Platforms (AWS & GCP)**. I love building scalable systems, optimizing performanc
 
 ---
 
-<div>
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-    <img alt="" src="https://github-readme-stats.vercel.app/api/top-langs/?username=K-KY&show_icons=true&count_private=true&theme=dark&hide_border=true" width=38% />
-</a>    
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img alt="" src="https://github-readme-stats.vercel.app/api?username=K-KY&layout=compact&theme=dark&hide_border=true&line_height=41" width=61% />
-</a>
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img alt="" src="https://github-readme-activity-graph.vercel.app/graph?username=K-KY&custom_title=My%20GitHub%20Activity&hide_border=true&theme=github" width=100%/>
-</a>
-</div>
-
----
-
 ### 🛠️ Tech Stack & Tools
 
 ##### **Languages**
