@@ -12,22 +12,6 @@ Platforms (AWS & GCP)**. I love building scalable systems, optimizing performanc
 
 ---
 
-### 🐾 GitAnimals Contribution Stats
-
-<div>
-    <a href="https://github.com/devxb/gitanimals">
-        <img alt="gitAnimals" src="https://render.gitanimals.org/farms/K-KY" width="100%" height="70%"/>
-    </a>
-
-[//]: # (    <a>)
-
-[//]: # (        <img src="https://render.gitanimals.org/lines/K-KY" width="55%"/>)
-
-[//]: # (    </a>)
-
-</div>
-
----
 
 ### 📊 GitHub Stats
 
